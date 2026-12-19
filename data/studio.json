@@ -1,0 +1,100 @@
+{
+    "studio": {
+    "name": "Horuczi Helga Kozmetika és Sminktetoválás",
+    "city": "Gödöllő",
+    "address": "Gödöllő, Gábor Áron utca 2-10., Átrium üzletház",
+    "openingHours": "Bejelentkezés alapján",
+    "intro": "Kozmetikus mesterként ,sminktetoválóként és bőrmegújító szakemberként segítem vendégeimet.",
+    "phone": "+36703133427",
+    "phoneDisplay": "+36 70 313 3427",
+    "email": "hhoruczi@gmail.com",
+    "facebook": "https://www.facebook.com/profile.php?id=100009096736973",
+    "instagram": "https://www.instagram.com/horuczi_helga_kozmetika/"
+  },
+  "serviceCategories": [
+    {
+      "title": "Kozmetikai és bőrmegújító kezelések",
+      "items": [
+        {
+          "name": "Arckezelés",
+          "details": "peeling, felpuhítás, tisztítás, gépi hatóanyagbevitel, pakolás",
+          "price": "17 000 Ft"
+        },
+        {
+          "name": "Tini kezelés",
+          "details": "peeling, felpuhítás, tisztítás, fertőtlenítés, regenerálás, pakolás",
+          "price": "16 000 Ft"
+        },
+        {
+          "name": "Arc- és dekoltázsmasszázs",
+          "details": "",
+          "price": "10 000 Ft"
+        },
+        {
+          "name": "Szépítő kezelés",
+          "details": "peeling, hatóanyagbevitel elektrokozmetikai géppel, masszázs, pakolás",
+          "price": "17 000 Ft"
+        },
+        {
+          "name": "Rádiófrekvenciás (RF) arcfeszesítés",
+          "details": "ultrahangos hatóanyagbevitel + masszázs",
+          "price": "21 000 Ft"
+        },
+        {
+          "name": "RF + mezoterápia + masszázs",
+          "details": "",
+          "price": "25 000 Ft"
+        },
+        {
+          "name": "Coll Age",
+          "details": "frakcionált rádiófrekvencia + hatóanyagbevitel",
+          "price": "25 000 Ft"
+        },
+        {
+          "name": "Nanotűs kezelés",
+          "details": "",
+          "price": "27 500 Ft"
+        },
+        {
+          "name": "Plazmakezelés",
+          "details": "",
+          "price": "10 000 – 15 000 Ft / alkalom"
+        },
+        {
+          "name": "Savas hámlasztás",
+          "details": "",
+          "price": "15 000 Ft / alkalom"
+        }
+      ]
+    },
+    {
+      "title": "Szempilla- és szemöldökfestés",
+      "items": [
+        { "name": "Szempillafestés", "details": "", "price": "3 000 Ft" },
+        { "name": "Szemöldökfestés", "details": "", "price": "3 000 Ft" }
+      ]
+    },
+    {
+      "title": "Gyanták",
+      "items": [
+        { "name": "Teljes láb", "details": "", "price": "8 000 Ft" },
+        { "name": "Láb térdig", "details": "", "price": "4 000 Ft" },
+        { "name": "Comb", "details": "", "price": "4 000 Ft" },
+        { "name": "Hónalj", "details": "", "price": "3 000 – 4 000 Ft" },
+        { "name": "Bajusz", "details": "", "price": "2 000 Ft" },
+        { "name": "Szemöldökszedés", "details": "", "price": "2 000 Ft" },
+        { "name": "Áll", "details": "", "price": "2 000 – 3 000 Ft" },
+        { "name": "Kar", "details": "", "price": "3 000 – 4 000 Ft" }
+      ]
+    },
+    {
+      "title": "Tartós smink (sminktetoválás)",
+      "items": [
+        { "name": "Szemöldök", "details": "", "price": "90 000 Ft" },
+        { "name": "Ajak", "details": "", "price": "90 000 Ft" },
+        { "name": "Szempillasűrítés", "details": "", "price": "60 000 Ft" },
+        { "name": "Korrekció (3 hónapon belül)", "details": "", "price": "10 000 Ft" }
+      ]
+    }
+  ]
+}
